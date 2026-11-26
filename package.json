@@ -1,0 +1,15 @@
+{
+  "name": "wishbone",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Wishbone: a personal agent swarm that lives on a Fly.io Sprite and forks the future.",
+  "workspaces": ["server", "web"],
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "build": "npm run build -w web && npm run build -w server",
+    "start": "node server/dist/server/src/index.js",
+    "dev": "npm run dev -w server",
+    "test": "npm test -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w web"
+  }
+}

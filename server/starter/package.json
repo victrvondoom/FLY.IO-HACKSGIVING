@@ -1,0 +1,10 @@
+{
+  "name": "turkey-timer",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Thanksgiving kitchen helpers: roast times and an oven planner.",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "bench": "node bench.js"
+  }
+}
