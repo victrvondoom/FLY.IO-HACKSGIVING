@@ -2,6 +2,7 @@
   "name": "wishbone",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "description": "Wishbone: a personal agent swarm that lives on a Fly.io Sprite and forks the future.",
   "workspaces": ["server", "web"],
   "engines": { "node": ">=22.6" },

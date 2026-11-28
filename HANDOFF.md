@@ -18,11 +18,16 @@ Read `.agent/findings.md` (Sprites/connector API facts) and `.agent/decisions.md
 - server/starter — sample workspace with failing tests + slow benchmark
 - web: package.json, vite config, index.html, icon, src/store.ts (live SSE + reducer), src/styles.css (design system)
 
+## DONE since
+- web UI (main.tsx: wishes, multiverse fork view, approve dialog with diff, board, ledger, machine) built and screenshot-checked
+- root package.json "type": "module" (fixes shared/ compiling as CJS)
+- README.md, scripts/sprite-deploy.sh (untested: no Sprite access here)
+
 ## PENDING
-1. web/src/main.tsx + App.tsx + views (Hearth composer, Wish multiverse fork SVG + lanes + approve dialog,
+1. (done) UI. Polish ideas: mobile check, light theme, live terminal styling.
    Board, Ledger, Machine). Classes already defined in styles.css. API: see server/src/index.ts routes.
-2. `npm run build`, run `npm start`, Playwright screenshot check.
-3. README.md + scripts/sprite-deploy.sh:
+2. Deploy to a real Sprite with scripts/sprite-deploy.sh and verify gateway list + Ollama connector + checkpoints there.
+3. (done) README + deploy script.
    `sprite create wishbone` ; copy repo ; `npm ci && npm run build` ;
    `sprite-env services create wishbone --cmd node --args server/dist/server/src/index.js --http-port 8080`
    Then in Fly dashboard: Sprites > Connectors > add Ollama Cloud, grant to sprite.
